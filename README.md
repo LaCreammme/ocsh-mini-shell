@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="assets/hero.svg" alt="ocsh. Un shell Unix en C. Pipes, jobs, signaux, scripts." width="100%"/>
+<img src="assets/hero_v2.svg" alt="ocsh. Un shell Unix en C. Pipes, jobs, signaux, scripts." width="100%"/>
 
 <p align="center">
   <img src="assets/sep.svg" alt="" width="100%"/>
