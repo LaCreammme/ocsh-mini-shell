@@ -36,16 +36,6 @@ All in C, directly on top of the Linux system calls.
   <img src="assets/sep.svg" alt="" width="100%"/>
 </p>
 
-## Features
-
-<p align="center">
-  <img src="assets/en/bento.svg" alt="Pipes, background jobs, signals, scripts, readline. 1,700 lines of C, 6 of 6 milestones, 14 commands and aliases, 0 zombie processes." width="100%"/>
-</p>
-
-<p align="center">
-  <img src="assets/sep.svg" alt="" width="100%"/>
-</p>
-
 ## Under the hood
 
 <p align="center">

@@ -36,16 +36,6 @@ Le tout en C, directement au-dessus des appels système Linux.
   <img src="assets/sep.svg" alt="" width="100%"/>
 </p>
 
-## Fonctionnalités
-
-<p align="center">
-  <img src="assets/bento.svg" alt="Pipes, arrière-plan, signaux, scripts, readline. 1 700 lignes de C, 6 jalons sur 6, 14 commandes et alias, 0 processus zombie." width="100%"/>
-</p>
-
-<p align="center">
-  <img src="assets/sep.svg" alt="" width="100%"/>
-</p>
-
 ## Sous le capot
 
 <p align="center">
