@@ -232,9 +232,3 @@ make
 <p align="center">
   <img src="assets/sep.svg" alt="" width="100%"/>
 </p>
-
-<div align="center">
-
-<sub>Designed and written at UIR / ESIN.</sub>
-
-</div>
